@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Sellsi</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">
+      <span class="dot"></span>
+      <span>Sellsi</span>
+    </div>
+
+    <div id="loggedOut" class="panel">
+      <input id="email" type="email" placeholder="you@company.com" autocomplete="username" />
+      <input id="password" type="password" placeholder="Password" autocomplete="current-password" />
+      <button id="loginBtn">Sign in</button>
+      <div id="loginError" class="error"></div>
+      <p class="hint">New here? <a id="signupLink" href="#" target="_blank">Create a free account</a></p>
+    </div>
+
+    <div id="loggedIn" class="panel hidden">
+      <div class="row">
+        <span class="label">Signed in as</span>
+        <span id="userEmail" class="value truncate"></span>
+      </div>
+
+      <div id="tabContext" class="tab-context hidden">
+        <span id="tabFlag"></span>
+        <span id="tabLabel"></span>
+      </div>
+
+      <div class="row">
+        <span class="label">Plan</span>
+        <span id="userPlan" class="value plan-pill">—</span>
+      </div>
+      <div class="row">
+        <span class="label">Credits</span>
+        <span id="userCredits" class="value">—</span>
+      </div>
+
+      <div class="row">
+        <span class="label">Show on Amazon pages</span>
+        <label class="switch">
+          <input type="checkbox" id="overlayToggle" checked />
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <a id="dashboardLink" class="btn-dashboard" href="#" target="_blank">Open Dashboard</a>
+      <button id="logoutBtn" class="secondary">Sign out</button>
+    </div>
+
+    <div id="pageBox" class="panel hidden" style="margin-top:12px">
+      <button id="openPanelBtn" class="btn-dashboard hidden" type="button">Open Sellsi panel on this page</button>
+      <div id="pageHint" class="hint hidden"></div>
+    </div>
+
+    <div class="footer">
+      Works on Amazon.com, Amazon.co.uk &amp; Amazon.in
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
